@@ -1,0 +1,31 @@
+[project]
+name = "meshrepair-lab"
+version = "0.1.0"
+description = "Learning-based Mesh Repair under Geometric Constraints (M1: Audit, DDG Primitives & Anti-Leakage Benchmark)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.13",
+    "trimesh>=4.4",
+    "libigl>=2.5",
+    "pymeshlab>=2023.12",
+    "pyvista>=0.44",
+    "matplotlib>=3.9",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
